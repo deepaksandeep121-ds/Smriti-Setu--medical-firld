@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Remix MDoNER Smriti Setu - NER Cognitive Care \u0026 Memory Platform",
+  "description": "Ministry of Development of North Eastern Region (MDoNER) AI-Based Cognitive Gaming, Reminiscence Therapy and Memory Assistance Platform for Elderly Dementia Patients across 8 North Eastern States.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
